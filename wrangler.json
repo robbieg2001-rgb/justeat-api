@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "justeat-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "2ff7990b-5622-47de-a6b9-74b30fc436c2",
+			"database_name": "my-binding"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
